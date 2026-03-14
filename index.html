@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <title>education4genz - Blog</title>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css">
+  <!-- Bootstrap core CSS (Updated to CDN for functionality) -->
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Material Design Bootstrap (Updated to CDN for functionality) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.1/css/mdb.min.css" rel="stylesheet">
+  
+  <style type="text/css">
+    html,
+    body,
+    header,
+    .carousel {
+      height: 100%;
+    }
+
+    @media (min-width: 800px) and (max-width: 850px) {
+      .navbar:not(.top-nav-collapse) {
+        background: #1C2331 !important;
+      }
+    }
+
+    /* Additional custom styling to ensure full-height display */
+    .view, .view .mask, .carousel-item {
+        height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar fixed-top navbar-expand-lg navbar-dark scrolling-navbar">
+    <div class="container">
+
+      <!-- Brand -->
+      <a class="navbar-brand" href="#" target="_blank">
+        <strong>education4genz</strong>
+      </a>
+
+      <!-- Collapse -->
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Links -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        <!-- Left -->
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="#">Home
+              <span class="sr-only">(current)</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#blog-section">Blogs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About Us</a>
+          </li>
+        </ul>
+
+        <!-- Right -->
+        <ul class="navbar-nav nav-flex-icons">
+          <li class="nav-item">
+            <a href="https://www.facebook.com/mdbootstrap" class="nav-link" target="_blank">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="https://twitter.com/MDBootstrap" class="nav-link" target="_blank">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link border border-light rounded">
+              <i class="fas fa-globe mr-2"></i>ZenithumMedia
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+  </nav>
+  <!-- Navbar -->
+
+  <!--Hero Section-->
+  <div id="hero-section" class="view" style="background-image: url('https://mdbootstrap.com/img/Photos/Others/images/76.jpg'); background-repeat: no-repeat; background-size: cover; height: 60vh; margin-top: 56px;">
+    <!-- Mask -->
+    <div class="mask rgba-black-light d-flex justify-content-center align-items-center">
+      <!-- Content -->
+      <div class="text-center white-text mx-5 wow fadeIn">
+        <h1 class="mb-4">
+          <strong>education4genz</strong>
+        </h1>
+        <p>
+          <strong>Latest thoughts and blogs for Gen Z</strong>
+        </p>
+        <p class="mb-4 d-none d-md-block">
+          <strong>Here you can read new articles about technology, lifestyle, and education. You can also share your own thoughts here.</strong>
+        </p>
+        <a href="#blog-section" class="btn btn-outline-white btn-lg">Read Blogs
+          <i class="fas fa-book-open ml-2"></i>
+        </a>
+      </div>
+      <!-- Content -->
+    </div>
+    <!-- Mask -->
+  </div>
+  <!--/.Hero Section-->
+
+  <!--Main layout-->
+  <main id="blog-section">
+    <div class="container">
+
+      <!-- Write New Blog Form -->
+      <section class="mt-5 wow fadeIn" id="write-blog">
+        <h2 class="my-5 h3 text-center">Write a New Blog</h2>
+        <div id="form-message"></div>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form id="add-blog-form" class="card p-4">
+              <div class="md-form">
+                <input type="text" id="blog-title" class="form-control" required>
+                <label for="blog-title">Blog Title</label>
+              </div>
+              <div class="md-form">
+                <input type="url" id="blog-image" class="form-control" required>
+                <label for="blog-image">Image URL (Link)</label>
+              </div>
+              <div class="md-form mt-3">
+                <textarea id="blog-content" class="md-textarea form-control" rows="3" required></textarea>
+                <label for="blog-content">Write Your Article Here</label>
+              </div>
+              <button class="btn btn-primary btn-block my-4" type="submit">Post Blog</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- /.Write New Blog Form -->
+
+      <!--Section: Blog Topics-->
+      <section class="mt-5 wow fadeIn">
+        <h2 class="my-5 h3 text-center">Latest Blogs</h2>
+
+        <!--Grid row-->
+        <div class="row" id="blog-grid">
+
+          <!--Grid column-->
+          <div class="col-lg-4 col-md-12 mb-4">
+            <!--Card-->
+            <div class="card">
+              <!--Card image-->
+              <div class="view overlay">
+                <img src="https://mdbootstrap.com/img/Photos/Others/images/81.jpg" class="card-img-top"
+                  alt="[Technology ki Image]">
+                <a href="#">
+                  <div class="mask rgba-white-slight"></div>
+                </a>
+              </div>
+              <!--Card content-->
+              <div class="card-body">
+                <!--Title-->
+                <h4 class="card-title">The Future of Technology</h4>
+                <!-- Date Added -->
+                <p class="small text-muted mb-2"><i class="far fa-clock"></i> 10 March 2026</p>
+                <!--Text-->
+                <p class="card-text">Today we will learn about new topics in technology. Read how AI and Machine Learning are changing the world.</p>
+                <a href="#" class="btn btn-primary btn-md">Read More
+                  <i class="fas fa-angle-right ml-2"></i>
+                </a>
+              </div>
+            </div>
+            <!--/.Card-->
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-4 col-md-6 mb-4">
+            <!--Card-->
+            <div class="card">
+              <!--Card image-->
+              <div class="view overlay">
+                <img src="https://mdbootstrap.com/img/Photos/Others/images/43.jpg" class="card-img-top"
+                  alt="[Education ki Image]">
+                <a href="#">
+                  <div class="mask rgba-white-slight"></div>
+                </a>
+              </div>
+              <!--Card content-->
+              <div class="card-body">
+                <!--Title-->
+                <h4 class="card-title">Gen Z and Education</h4>
+                <!-- Date Added -->
+                <p class="small text-muted mb-2"><i class="far fa-clock"></i> 12 March 2026</p>
+                <!--Text-->
+                <p class="card-text">What is the importance of online education in the modern era? Know how necessary it is for students to learn new skills.</p>
+                <a href="#" class="btn btn-primary btn-md">Read More
+                  <i class="fas fa-angle-right ml-2"></i>
+                </a>
+              </div>
+            </div>
+            <!--/.Card-->
+          </div>
+          <!--Grid column-->
+
+          <!--Grid column-->
+          <div class="col-lg-4 col-md-6 mb-4">
+            <!--Card-->
+            <div class="card">
+              <!--Card image-->
+              <div class="view overlay">
+                <img src="https://mdbootstrap.com/img/Photos/Others/images/13.jpg" class="card-img-top"
+                  alt="[Lifestyle ki Image]">
+                <a href="#">
+                  <div class="mask rgba-white-slight"></div>
+                </a>
+              </div>
+              <!--Card content-->
+              <div class="card-body">
+                <!--Title-->
+                <h4 class="card-title">New Lifestyle</h4>
+                <!-- Date Added -->
+                <p class="small text-muted mb-2"><i class="far fa-clock"></i> 13 March 2026</p>
+                <!--Text-->
+                <p class="card-text">What does Gen Z think about maintaining mental health and work-life balance? Get detailed information in this article.</p>
+                <a href="#" class="btn btn-primary btn-md">Read More
+                  <i class="fas fa-angle-right ml-2"></i>
+                </a>
+              </div>
+            </div>
+            <!--/.Card-->
+          </div>
+          <!--Grid column-->
+
+        </div>
+        <!--Grid row-->
+
+        <!-- Pagination -->
+        <nav class="d-flex justify-content-center wow fadeIn mt-4">
+          <ul class="pagination pg-blue">
+            <li class="page-item disabled">
+              <a class="page-link" href="#" aria-label="Previous">
+                <span aria-hidden="true">&laquo;</span>
+                <span class="sr-only">Previous</span>
+              </a>
+            </li>
+            <li class="page-item active">
+              <a class="page-link" href="#">1
+                <span class="sr-only">(current)</span>
+              </a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="#" onclick="alert('Dusra page open karne ke liye Backend/Database connect karna padega! Yeh abhi sirf demo design hai.'); return false;">2</a>
+            </li>
+            <li class="page-item">
+              <a class="page-link" href="#" aria-label="Next" onclick="alert('Dusra page open karne ke liye Backend/Database connect karna padega! Yeh abhi sirf demo design hai.'); return false;">
+                <span aria-hidden="true">&raquo;</span>
+                <span class="sr-only">Next</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+        <!-- Pagination -->
+
+      </section>
+      <!--Section: Blog Topics-->
+
+    </div>
+  </main>
+  <!--Main layout-->
+
+  <!--Footer-->
+  <footer class="page-footer text-center font-small mt-4 wow fadeIn">
+
+    <!--Call to action-->
+    <div class="pt-4">
+      <a class="btn btn-outline-white" href="#write-blog" role="button">Write a New Blog
+        <i class="fas fa-pencil-alt ml-2"></i>
+      </a>
+      <a class="btn btn-outline-white" href="#" role="button">Subscribe
+        <i class="fas fa-envelope ml-2"></i>
+      </a>
+    </div>
+    <!--/.Call to action-->
+
+    <hr class="my-4">
+
+    <!-- Social icons -->
+    <div class="pb-4">
+      <a href="https://www.facebook.com/mdbootstrap" target="_blank">
+        <i class="fab fa-facebook-f mr-3"></i>
+      </a>
+
+      <a href="https://twitter.com/MDBootstrap" target="_blank">
+        <i class="fab fa-twitter mr-3"></i>
+      </a>
+
+      <a href="https://www.youtube.com/watch?v=7MUISDJ5ZZ4" target="_blank">
+        <i class="fab fa-youtube mr-3"></i>
+      </a>
+
+      <a href="https://github.com/mdbootstrap/bootstrap-material-design" target="_blank">
+        <i class="fab fa-github mr-3"></i>
+      </a>
+    </div>
+    <!-- Social icons -->
+
+    <!--Copyright-->
+    <div class="footer-copyright py-3">
+      © 2026 Copyright:
+      <a href="#"> education4genz.com </a>
+    </div>
+    <!--/.Copyright-->
+
+  </footer>
+  <!--/.Footer-->
+
+  <!-- SCRIPTS -->
+  <!-- JQuery -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <!-- Bootstrap tooltips -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.4/umd/popper.min.js"></script>
+  <!-- Bootstrap core JavaScript -->
+  <script type="text/javascript" src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+  <!-- MDB core JavaScript -->
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.1/js/mdb.min.js"></script>
+  <!-- Initializations -->
+  <script type="text/javascript">
+    // Animations initialization
+    new WOW().init();
+
+    // Blog post karne ka logic
+    document.getElementById('add-blog-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const title = document.getElementById('blog-title').value;
+      const image = document.getElementById('blog-image').value;
+      const content = document.getElementById('blog-content').value;
+
+      // Aaj ki date generate karne ke liye
+      const dateOptions = { year: 'numeric', month: 'long', day: 'numeric' };
+      const currentDate = new Date().toLocaleDateString('en-IN', dateOptions);
+
+      // Naya blog card banayein (Date ke sath)
+      const newCard = `
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card">
+          <div class="view overlay">
+            <img src="${image}" class="card-img-top" onerror="this.src='https://mdbootstrap.com/img/Photos/Others/images/16.jpg'" alt="[Blog ki Image]">
+            <a href="#">
+              <div class="mask rgba-white-slight"></div>
+            </a>
+          </div>
+          <div class="card-body">
+            <h4 class="card-title">${title}</h4>
+            <p class="small text-muted mb-2"><i class="far fa-clock"></i> ${currentDate}</p>
+            <p class="card-text">${content.length > 100 ? content.substring(0, 100) + '...' : content}</p>
+            <a href="#" class="btn btn-primary btn-md">Read More
+              <i class="fas fa-angle-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>`;
+
+      // Naye blog ko grid ki shuruwat mein add karein
+      document.getElementById('blog-grid').insertAdjacentHTML('afterbegin', newCard);
+      
+      // Form clear karein
+      this.reset();
+      
+      // Success message dikhayein
+      const msgDiv = document.getElementById('form-message');
+      msgDiv.innerHTML = '<div class="alert alert-success mt-3">Your blog has been posted successfully!</div>';
+      setTimeout(() => {
+        msgDiv.innerHTML = '';
+      }, 4000);
+    });
+  </script>
+</body>
+</html>
